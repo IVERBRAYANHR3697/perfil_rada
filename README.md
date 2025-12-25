@@ -37,19 +37,6 @@ Soy un estudiante de **Ingeniería de Sistemas** apasionado por **Flutter**, **D
 - Postman  
 - Figma
 
----
-
-## 📌 Proyectos destacados
-
-### 🔹 Proyecto Flutter 1
-Descripción breve: Aplicación móvil de ejemplo usando **Flutter y Firebase**.  
-![Proyecto 1](https://via.placeholder.com/300x150.png?text=Proyecto+Flutter+1)  
-🔗 Repositorio: <link>
-
-### 🔹 Proyecto Flutter 2
-Descripción breve: App multiplataforma con gestión de usuarios y base de datos en Firebase.  
-![Proyecto 2](https://via.placeholder.com/300x150.png?text=Proyecto+Flutter+2)  
-🔗 Repositorio: <link>
 
 ---
 
